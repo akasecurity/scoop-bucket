@@ -1,12 +1,12 @@
 {
-  "version": "0.9.27",
+  "version": "0.9.28",
   "description": "Local-first security control plane for AI coding agents",
   "homepage": "https://github.com/akasecurity/ai-tc",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/akasecurity/ai-tc/releases/download/bin-v0.9.27/aka-0.9.27-win32-x64.zip",
-      "hash": "340bf40cbb117b2ac0153e91fcf4e2cfa36ee25b61dda6db02bc55c4a83ab3ba",
+      "url": "https://github.com/akasecurity/ai-tc/releases/download/bin-v0.9.28/aka-0.9.28-win32-x64.zip",
+      "hash": "a3d6128624fffffb3aeb5fd46026cd0850e26162722f2307f2622c7873a82e05",
       "extract_dir": "aka-win32-x64"
     }
   },
